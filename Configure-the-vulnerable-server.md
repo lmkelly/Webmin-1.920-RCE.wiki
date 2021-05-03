@@ -17,3 +17,17 @@ sudo sed -i s/passwd_mode=0/passwd_mode=2/g /etc/webmin/miniserv.conf;sudo servi
 ```
 
 ## Ansible configuration
+
+1. Create a copy of this repo on a machine that has SSH access to the target
+2. Change the IP address listed in the [inventory file](https://github.com/lmkelly/Webmin-1.920-RCE/blob/master/ansible/inventory.txt) to that of the vulnerable server
+3. Run the following commands on the vulnerable server to prepare it
+```
+sudo apt update
+sudo apt upgrade -y
+```
+4. Install ansible
+5. Execute the ansible playbook on the target
+```
+cd anible
+ansible-playbook -i inventory.txt -u [target superuser] -K --ask-pass provision-target.yml
+```
