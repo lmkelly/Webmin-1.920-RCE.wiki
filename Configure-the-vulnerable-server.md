@@ -1,5 +1,7 @@
 The build steps below were performed on xUbuntu server 20.04
 
+## Manual Configuration
+
 ```
 sudo apt update
 sudo apt upgrade -y
