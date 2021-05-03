@@ -1,1 +1,1 @@
-[[Manually configure the vulnerable server]]
+[[Configure the vulnerable server]]
