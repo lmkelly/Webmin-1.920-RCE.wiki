@@ -1,0 +1,1 @@
+[[Manually configure the vulnerable server]]
