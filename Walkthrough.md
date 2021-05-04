@@ -13,4 +13,10 @@ Once the server is vulnerable you can run any command on it as root either throu
 After installing the required packages on your remote machine, download the script using wget and then compile it.
 
 Here is a screenshot of it in action
+
 ![Capture](https://user-images.githubusercontent.com/45275395/116949344-e9cf4180-ac4f-11eb-889c-cf1dc90a0440.PNG)
+
+If you want to use the metasploit module to open a command shell follow the directions outlined in the last section of [[Exploit vulnerable server]]. After setting all the variables it will create a reverse shell like the following screenshot.
+
+![Capture](https://user-images.githubusercontent.com/45275395/116949447-39157200-ac50-11eb-9455-07bcaffc8f65.PNG)
+
