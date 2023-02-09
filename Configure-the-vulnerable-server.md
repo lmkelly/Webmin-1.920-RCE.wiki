@@ -14,6 +14,7 @@ Sudo apt install python -y
 wget https://netix.dl.sourceforge.net/project/webadmin/webmin/1.920/webmin_1.920_all.deb
 sudo dpkg -i webmin_1.920_all.deb
 sudo sed -i s/passwd_mode=0/passwd_mode=2/g /etc/webmin/miniserv.conf;sudo service webmin restart
+t
 ```
 
 ## Ansible configuration
